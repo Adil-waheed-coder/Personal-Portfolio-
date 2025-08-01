@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="website.images.2.jpg">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/253c331c13.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="Preview.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#porfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-xmark" onclick="closemenu()"></i>
+                    
+
+                </ul>
+                <i class="fas fa-bars"onclick="openmenu()"></i>
+            </nav>
+           
+        <div class="header-text">
+        <p> Front End Developer</p>
+        <h1> Hi, I am <span>Adil </span> Waheed</h1>
+        </div>
+
+       <!-- <div class="right-col"> 
+
+        <audio controls autoplay loop muted  >
+            <source src="mp34.102.mp3" type="audio/mpeg">
+        </audio>
+        </div> --->
+
+       <!-- <div class="right-col">
+
+            <video width="200px" controls autoplay muted loop>
+                <source src="video.112.mp4" type="video/mp4">
+            </video>
+            </div> -->
+            <div class="right-col">
+                <p>Click here To Listen</p>
+                <img src="play.button.20.jpg"  id="icon" >
+                </div>
+
+           
+
+           
+        </div>
+
+    </div>
+
+    <audio id="mysong"  loop >
+        <source src="mp34.102.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!--- About-->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+            <div class="about-col-1">
+                <img src="my.picture 3.jpeg" height="550" width="250">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title"> About Me</h1>
+                <p> I'm a junior front-end developer who has a strong foundation in HTML, CSS, JavaScript, and React.js and has great understanding of API integrations. Currently pursuing a computer science degree with a focus on software development at The Open University UK. I have created many personal projects, which include a Gemini clone, a Netflix clone, and a modern React.js web application, which showcase my experience in web development. Moreover, I'm further enhancing my skills in modern technologies like Angular. I'm eager to contribute my developing technical skills to exciting projects within a forward-thinking company.</p>
+            
+                    <div class="tab-titles">
+                <p class="tab-links active-link" onclick="functiontab('skills')">Skills</p>
+                <p class="tab-links" onclick="functiontab('experience')">Experience</p>
+                <p class="tab-links" onclick="functiontab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>Web Development</span><br> React.js: Proficient<br> JavaScript: Proficient <br> CSS Media Queries: Proficient<br> CSS: Proficient <br>HTML: Proficient <br> Angular JS: Currently Learning<br> Python: Developing Proficiency</li>
+                    <li><span> Soft Skills</span><br> Problem-solving <br> Logical thinking <br> Creativity (demonstrated through website development) <br> Self-learning (actively enhancing, React.js, JavaScript and CSS skills, and learning Angular)<br> Time management (managing personal projects alongside studies) </li>
+                    <li><span>Tools & Software</span><br>Visual Studio Code (VS Code): Proficient<br>Git/GitHub: Proficient<br> Netlify: Proficient<br> Node.js: Proficient</li>
+                    <li><span>Languages</span><br> English - Upper Intermediate <br> Arabic - Intermediate <br> Urdu - Native</li>
+                    
+                </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+                <ul>
+                    <li><span>2024 - 2025</span><br> Web Development & Design Training (Open University UK)<br>Participating in comprehensive training focused on website design principles and front-end development technologies including HTML, CSS, CSS Media Queries, JavaScript and React.js.
+                    Gaining hands-on experience through practical exercises and project work, building a foundation in creating responsive and interactive web solutions.</li>
+                    <li><span>2024 - Current</span><br> Interactive Web Application Development (Open University UK)<br>Participated in learning activities centered around the development of interactive web applications.
+                         Acquired practical skills in using JavaScript to implement dynamic features and enhance user engagement in web projects.
+                         </li>
+                    <li><span>2025 - Current</span><br> UI/UX Design Training at (Open University UK)<br> Engaging in focused training to understand and apply User Interface (UI) and User Experience (UX) design principles. Learning to create user-centered designs with an emphasis on usability, visual appeal, and effective user flows.</li>
+                </ul>
+            </div>
+            <div class="tab-contents" id="education">
+                <ul>
+                    <li><span>2018 - 2020</span><br> Cambridge GCSE O/levels from The Lahore Lyceum School, Lahore, Pakistan</li>
+                    <li><span>2021 - 2023</span><br> Cambridge GCE A/levels  from Manarat International Schools, Jeddah, Saudi Arabia<br> [Subjects - Mathematics, Physics, Computer Science]</li>
+                    <li><span>2024 - Expected Graduation: April 2027</span><br> Bachelor of Science in Computing/IT (with a focus on Software Development) from The Open University UK </li>
+                </ul>
+            </div>
+            </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!---- Services-------->
+  <div id="services">
+    <div class="container">
+        <h1 class="sub-title"> My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                
+                <h2> Web Developer</h2>
+                <p> Independently developed modern web applications(which inclues Gemini clone, Netflix clone and modern React.js web application) using React.js and API integration to build a practical understanding of front-end development.<br> Focused on creating interactive and user-friendly interfaces through logical programming and efficient code. </p>
+            <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                
+                
+                
+                <h2>Web Designer</h2>
+                <p>Designed a personal portfolio website using HTML, CSS, and JavaScript to showcase my creative design abilities and web development projects.
+                     Focused on creating a visually appealing, user-friendly, and responsive design, incorporating principles of layout, typography, and color theory.
+                     Continuously improving my design skills and understanding of user experience (UX) principles.
+                     Enhancing my ability to create responsive designs using CSS media queries to ensure optimal viewing across various devices.</p>
+            <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                
+                
+                <h2>UI/UX Design</h2>
+                <p>
+                Applied user-centered design thinking in the planning and development of my web projects, focusing on creating intuitive and efficient user flows.
+                Conducted informal usability considerations and thinking about ease of navigation, clear calls to action) to enhance the user experience of my applications and portfolio website.
+                Demonstrated an understanding of the importance of accessibility and responsiveness in creating positive user interactions across different devices.</p>
+            <a href="#">Learn more</a>
+            </div>
+        </div>
+
+    </div>
+  </div>
+  
+  <!--- Portfolio -->
+  <div id="porfolio">
+    <div class="container">
+        <h1 class="sub-title"> My Projects</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="Gemini.Photo.jpg">
+                <div class="Layer">
+                    <h3> Gemini Clone </h3>
+                    <p>Created a generative AI chat application like Google Gemini using React.js and focused on building a smooth user experience. This project involved using Integrated Gemini API from Google AI Studio which allows advance language understanding. This project shows strong skills in front-end development and understanding of API integration</p>
+                <a href="https://ge-mini-clo-ne-ec2cf7.netlify.app/"target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                
+                </div>
+            
+            </div>
+                <div class="work">
+                    <img src="Restaurant.photo.jpg "height= "300" width="300">
+                    <div class="Layer">
+                        <h3>Modern Restaurant Application</h3>
+                        <p> Built a fully responsive modern restaurant application using React.js, focusing on UI/UX design for seamless user experience. This project contains dynamic navigation bar and menu display and has interactive functionalities. As a front-end development this project highlights my ability to develop and deploy modern, fully functional and responsive websites</p>
+                    <a href="https://restaurant-application-13b679.netlify.app/"target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    
+                    </div>
+                </div>
+                    <div class="work">
+                        <img src="Netflix.phtot.jpg" height="300" width="300">
+                        <div class="Layer">
+                            <h3> Netflix Clone</h3>
+                            <p>Developed a Netflix clone web application using React.js and built the user authentication using Firebase. Also used the Integrated API from TMDB to display the movies details. This project showcases my expertise in front-end development and working with external APIs</p>
+                        <a href="https://marvelous-torrone-8f0891.netlify.app/"target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                        
+                        </div>
+                    </div>
+        </div>
+        <a href="#" class="btn"> See more </a>
+
+    </div>
+  </div>
+  
+  <!-- Contact -->
+   <div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title"> Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> wadil5547@gmail.com</p>
+                <p> <i class="fa-solid fa-phone"></i> +966592742898</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/mohd.adil.98434997"target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://x.com/AdilWaheed60608"target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/adilwaheed88/?hl=en"target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="http://www.linkedin.com/in/adil-waheed-337545245"target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="Adil.CV.FINA.pdf"  download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2"> Submit</button>
+                
+                </form>
+            </div>
+
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright © Adil. Made with <i class="fa-solid fa-heart"></i></p>
+    </div>
+   </div>
+    
+    <script src="index.js"> </script>
+</body>
+</html>
